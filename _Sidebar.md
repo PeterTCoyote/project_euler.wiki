@@ -1,2 +1,2 @@
-Level 1
-  Level 2
+- [Level 1](https://github.com/ptoeroek-rms/project_euler/wiki/Level-1)
+  - [Level 2](https://github.com/ptoeroek-rms/project_euler/wiki/Level-1)
